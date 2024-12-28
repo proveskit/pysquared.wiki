@@ -1,0 +1,1 @@
+On Dec 27 2024 The TX State software team met with Michael to walk through the circuitpy_flight_software repo.
