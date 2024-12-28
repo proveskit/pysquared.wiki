@@ -16,7 +16,7 @@ Flight Control Board Documentation:
 	https://docs.proveskit.space/en/latest/core_documentation/hardware/FC_board/
 
 TXST Remote Access: 
-	Hey team, to use the remote machine you can request access to the VPN by signing up at this link: [https://login.tailscale.com/admin/invite/Dk37h6aC7zT](https://login.tailscale.com/admin/invite/Dk37h6aC7zT "https://login.tailscale.com/admin/invite/Dk37h6aC7zT") Then follow the instructions here: [https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx](https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx "https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx")
+	Hey team, to use the remote machine you can request access to the VPN by signing up at this link: Ask Nate for tailscale link. Then follow the instructions here: [https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx](https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx "https://txst.sharepoint.com/sites/GRP-texasstatespacelab2/SitePages/Space-Lab-Remote-Access.aspx")
 
 Below is the link for the functional flowgraph that we've been working on during our AHOD meetings. Carter, Tina asked to share an editable version so she could clean up what we have so far (thank you Tina!). 
 [https://drive.google.com/file/d/18SP1Azxx5NX6vmipl-dhfN0-1rkKULnt/view?usp=sharing](https://drive.google.com/file/d/18SP1Azxx5NX6vmipl-dhfN0-1rkKULnt/view?usp=sharing "https://drive.google.com/file/d/18sp1azxx5nx6vmipl-dhfn0-1rkkulnt/view?usp=sharing")
