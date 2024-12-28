@@ -26,3 +26,8 @@ https://github.com/proveskit/circuitpy_flight_software/pull/26/files#diff-8a19f9
 
 Pin reference: 
 https://github.com/proveskit/flight_controller_board/blob/main/Firmware/pysquared_rp2040_flight_controller_v1a/pins.c
+
+circutpython general docs
+https://docs.circuitpython.org/en/latest/README.html](https://docs.circuitpython.org/en/latest/README.html "https://docs.circuitpython.org/en/latest/README.html")
+
+You might find it helpful to understand how the CubeSat Launch Initiative works. NASA's CubeSat 101 handbook has a lot of good information. I suggest at least reading through chapter 2 as that will give you a lot of context about what the lab is doing as a whole and what we have coming up. https://www.nasa.gov/wp-content/uploads/2017/03/nasa_csli_cubesat_101_508.pdf>)
